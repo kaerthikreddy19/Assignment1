@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admission Form</title>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a> |
+    <a href="admission.html">Admission</a> |
+    <a href="departments.html">Departments</a> |
+    <a href="results.html">Results</a> |
+    <a href="media.html">Media</a>
+</nav>
+
+<h2>Student Admission Form</h2>
+
+<form method="post">
+    <fieldset>
+        <legend>Personal Details</legend>
+
+        Full Name:
+        <input type="text" name="fullname"><br><br>
+
+        Email:
+        <input type="email" name="email"><br><br>
+
+        Phone Number:
+        <input type="tel" name="phone"><br><br>
+
+        Department:
+        <select name="department">
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>EEE</option>
+            <option>Mechanical</option>
+        </select><br><br>
+
+        Languages Known:<br>
+        <input type="checkbox"> English
+        <input type="checkbox"> Hindi
+        <input type="checkbox"> Telugu<br><br>
+
+        Upload ID Proof:
+        <input type="file"><br><br>
+
+        Address:<br>
+        <textarea rows="4" cols="30"></textarea><br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </fieldset>
+</form>
+
+</body>
+</html>
